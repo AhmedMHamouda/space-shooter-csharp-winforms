@@ -1,0 +1,21 @@
+C:\Users\Ahmed Hamouda\Desktop\Space Shooter Game\bin\Debug\Space Shooter Game.exe.config
+C:\Users\Ahmed Hamouda\Desktop\Space Shooter Game\bin\Debug\Space Shooter Game.exe
+C:\Users\Ahmed Hamouda\Desktop\Space Shooter Game\bin\Debug\Space Shooter Game.pdb
+C:\Users\Ahmed Hamouda\Desktop\Space Shooter Game\obj\Debug\Space Shooter Game.csproj.AssemblyReference.cache
+C:\Users\Ahmed Hamouda\Desktop\Space Shooter Game\obj\Debug\Space Shooter Game.csproj.SuggestedBindingRedirects.cache
+C:\Users\Ahmed Hamouda\Desktop\Space Shooter Game\obj\Debug\Space_Shooter_Game.Properties.Resources.resources
+C:\Users\Ahmed Hamouda\Desktop\Space Shooter Game\obj\Debug\Space Shooter Game.csproj.GenerateResource.cache
+C:\Users\Ahmed Hamouda\Desktop\Space Shooter Game\obj\Debug\Space Shooter Game.csproj.CoreCompileInputs.cache
+C:\Users\Ahmed Hamouda\Desktop\Space Shooter Game\obj\Debug\Space Shooter Game.exe
+C:\Users\Ahmed Hamouda\Desktop\Space Shooter Game\obj\Debug\Space Shooter Game.pdb
+C:\Users\Ahmed Hamouda\Desktop\Space Shooter Game\obj\Debug\Space_Shooter_Game.BackGround.resources
+C:\Users\PC\OneDrive\Desktop\Projects\Space Shooter Game (2)\Space Shooter Game\bin\Debug\Space Shooter Game.exe.config
+C:\Users\PC\OneDrive\Desktop\Projects\Space Shooter Game (2)\Space Shooter Game\bin\Debug\Space Shooter Game.exe
+C:\Users\PC\OneDrive\Desktop\Projects\Space Shooter Game (2)\Space Shooter Game\bin\Debug\Space Shooter Game.pdb
+C:\Users\PC\OneDrive\Desktop\Projects\Space Shooter Game (2)\Space Shooter Game\obj\Debug\Space Shooter Game.csproj.AssemblyReference.cache
+C:\Users\PC\OneDrive\Desktop\Projects\Space Shooter Game (2)\Space Shooter Game\obj\Debug\Space_Shooter_Game.BackGround.resources
+C:\Users\PC\OneDrive\Desktop\Projects\Space Shooter Game (2)\Space Shooter Game\obj\Debug\Space_Shooter_Game.Properties.Resources.resources
+C:\Users\PC\OneDrive\Desktop\Projects\Space Shooter Game (2)\Space Shooter Game\obj\Debug\Space Shooter Game.csproj.GenerateResource.cache
+C:\Users\PC\OneDrive\Desktop\Projects\Space Shooter Game (2)\Space Shooter Game\obj\Debug\Space Shooter Game.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Desktop\Projects\Space Shooter Game (2)\Space Shooter Game\obj\Debug\Space Shooter Game.exe
+C:\Users\PC\OneDrive\Desktop\Projects\Space Shooter Game (2)\Space Shooter Game\obj\Debug\Space Shooter Game.pdb
